@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mine Arbeid</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 80px;
+        }
+
+        header h1 {
+            color: #b74b4b;
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #b74b4b;
+        }
+
+        .projects-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .projects-section h2 {
+            color: #b74b4b;
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .project-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 20px;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(183, 75, 75, 0.3);
+        }
+
+        .project-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 25px rgba(183, 75, 75, 0.5);
+        }
+
+        .project-card img {
+            width: 100%;
+            border-radius: 15px;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .project-card h3 {
+            color: #b74b4b;
+            margin-top: 15px;
+        }
+
+        .project-card p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 25px;
+            background-color: #b74b4b;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background-color: #922f2f;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Portfolio</h1>
+        <nav>
+            <a href="index.html">Hjem</a>
+            <a href="ommeg.html">Om meg</a>
+            <a href="kontkt.html">Kontakt</a>
+            <a href="minearbeid.html" style="color: #b74b4b;">Mine arbeid</a>
+        </nav>
+    </header>
+
+    <section class="projects-section">
+        <h2>Mine arbeid</h2>
+        <p>Her vil jeg legge ut prosjekter, design og annet arbeid jeg lager underveis.</p>
+
+        <div class="projects-container">
+            <!-- Du kan kopiere og lime inn flere kort under etterhvert -->
+            <div class="project-card">
+                <img src="last ned (1).jpg" alt="Prosjekt eksempel">
+                <h3>Arbeid 1</h3>
+                <p>Coming soon</p>
+            </div>
+
+            <div class="project-card">
+                <img src="Skjermbilde 2025-10-22 081318.png" alt="Prosjekt eksempel">
+                <h3>Arbeid 2</h3>
+                <p>Coming soon</p>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-btn">← Tilbake til forsiden</a>
+    </section>
+</body>
+</html>

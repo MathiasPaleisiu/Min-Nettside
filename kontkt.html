@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 80px;
+        }
+
+        header h1 {
+            color: #b74b4b;
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #b74b4b;
+        }
+
+        .contact-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            min-height: 80vh;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .contact-box {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 0 15px rgba(183, 75, 75, 0.3);
+            transition: 0.3s;
+        }
+
+        .contact-box:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 25px rgba(183, 75, 75, 0.5);
+        }
+
+        h2 {
+            color: #b74b4b;
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            padding: 12px 15px;
+            border-radius: 10px;
+            color: white;
+            font-size: 16px;
+            outline: none;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        button {
+            background-color: #b74b4b;
+            border: none;
+            padding: 12px;
+            border-radius: 30px;
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #922f2f;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 25px;
+            color: #b74b4b;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Portfolio</h1>
+        <nav>
+            <a href="index.html">Hjem</a>
+            <a href="ommeg.html">Om meg</a>
+            <a href="kontkt.html" style="color: #b74b4b;">Kontakt</a>
+            <a href="minearbeid.html">Mine Arbeid</a>
+            <a href="#experience"></a>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <div class="contact-box">
+            <h2>Kontakt meg</h2>
+            <p>Har du spørsmål, samarbeid eller vil bare si hei? Send meg en melding!</p>
+
+            <form action="#" method="post">
+                <input type="text" name="navn" placeholder="Ditt navn" required>
+                <input type="email" name="epost" placeholder="Din e-postadresse" required>
+                <textarea name="melding" placeholder="Skriv meldingen din her..." required></textarea>
+                <button type="submit">Send melding</button>
+            </form>
+
+            <a href="index.html" class="back-btn">← Tilbake til forsiden</a>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om Meg</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 80px;
+        }
+
+        header h1 {
+            color: #b74b4b;
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #b74b4b;
+        }
+
+        .content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            min-height: 80vh;
+            padding: 40px;
+        }
+
+        .about-box {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 700px;
+            box-shadow: 0 0 15px rgba(183, 75, 75, 0.3);
+            transition: 0.3s;
+        }
+
+        .about-box:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 25px rgba(183, 75, 75, 0.5);
+        }
+
+        h2 {
+            color: #b74b4b;
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #b74b4b;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background-color: #922f2f;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Portfolio</h1>
+        <nav>
+            <a href="index.html">Hjem</a>
+            <a href="ommeg.html" style="color: #b74b4b;">Om meg</a>
+            <a href="kontkt.html">Kontakt</a>
+            <a href="minearbeid.html">Mine Arbeid</a>
+            <a href="#experience"></a>
+            <a href="#contact"></a>
+        </nav>
+    </header>
+
+    <section class="content">
+        <div class="about-box">
+            <h2>Om meg</h2>
+            <p>
+                Hei! Jeg heter <strong>Mathias</strong> og er en "engasjert" elev ved Haugaland vgs.  
+                Gjennom skole og egne prosjekter har jeg lært å bygge "nettside",
+                redigere bilder, og jobbe kreativt med digitale medier.
+            </p>
+            <p>
+                Når jeg ikke sitter foran skjermen, liker jeg å utforske naturen, høre på musikk  
+                og lære nye ting innen teknologi og kreativitet.
+            </p>
+            <a href="index.html" class="back-btn">← Tilbake til forsiden</a>
+        </div>
+    </section>
+</body>
+</html>
